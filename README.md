@@ -3,7 +3,7 @@
 Phrase choc : **Dans cette forêt, la voix de ton meilleur ami est le dernier son que tu veux entendre.**
 
 - Type de projet : jeu vidéo
-- Auteur : [Ton nom]
+- Auteur : Alexis Exina
 
 ![Écran titre du jeu Ne réponds pas](img/maquette-menu.jpg)
 
